@@ -1,6 +1,12 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:1e293b&height=140&section=header&text=Ranjeet%20Munjewar&fontSize=38&fontColor=f8fafc&desc=AI%20%26%20Data%20Science%20%7C%20Machine%20Learning%20%7C%20Full-Stack%20Developer&descSize=16&descAlignY=68" width="100%" alt="Ranjeet Munjewar Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:1e293b&height=140&section=header&text=Ranjeet%20Munjewar&fontSize=38&fontColor=f8fafc&animation=fadeIn&desc=AI%20%26%20Data%20Science%20%7C%20Machine%20Learning%20%7C%20Deep%20Learning%20%26%20NLP&descSize=16&descAlignY=68" width="100%" alt="Ranjeet Munjewar Banner" />
 </div>
+
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3200&pause=1000&color=0EA5E9&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Ranjeet+Munjewar+%F0%9F%91%8B;AI+%26+Data+Science+Student+%40+DBATU;Aspiring+Machine+Learning+Engineer;Python+%C2%B7+R+%C2%B7+TensorFlow+%C2%B7+SQL+%C2%B7+NLP+%26+CV" alt="Animated Typing Intro" />
+  </a>
+</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/ranjeet-munjewar-643a02283/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -10,11 +16,11 @@
 
 ### 👋 About Me
 
-I'm an **AI & Data Science student** at **Dr. Babasaheb Ambedkar Technological University (DBATU)** and an aspiring **Machine Learning Engineer & Full-Stack Developer** from India. I enjoy bridging **Data Science / ML research** (NLP, Computer Vision, Deep Learning) with **production full-stack web apps** using TypeScript, Next.js, and Python.
+I'm an **AI & Data Science student** at **Dr. Babasaheb Ambedkar Technological University (DBATU)** and an aspiring **Machine Learning Engineer** from India. I build end-to-end **Data Science, Machine Learning, and AI applications** across **NLP, Computer Vision, Deep Learning, and LLMs**.
 
 - 🔭 **Currently building:** [Anime Archive](https://github.com/Ranjeet-220/anime-archive) (3D Virtual Museum & Encyclopedia) & [AI Cover Letter & Resume Builder](https://github.com/Ranjeet-220/ai-cover-letter-resume-builder)
-- 🧠 **Focus areas:** Data Science, Machine Learning, Deep Learning (CNNs / Transfer Learning), NLP, LLMs & Full-Stack AI Systems
-- 💼 **Looking for:** Internships and entry-level roles in **AI, Data Science, Machine Learning, or Full-Stack Development**
+- 🧠 **Focus areas:** Data Science, Machine Learning, Deep Learning (CNNs / Transfer Learning), NLP, Computer Vision & Applied LLMs
+- 💼 **Looking for:** Internships and opportunities in **AI, Data Science, and Machine Learning**
 - 📫 **Reach me:** [ranjeetmunjewar@gmail.com](mailto:ranjeetmunjewar@gmail.com) · [LinkedIn](https://www.linkedin.com/in/ranjeet-munjewar-643a02283/)
 
 ---
@@ -27,7 +33,7 @@ I'm an **AI & Data Science student** at **Dr. Babasaheb Ambedkar Technological U
 
 - **Data Science & AI/ML:** `Python` · `R` · `TensorFlow` · `Keras` · `scikit-learn` · `Pandas` · `NumPy` · `OpenCV` · `NLTK` · `TextBlob` · `SQL` · `Jupyter`
 - **GenAI & LLMs:** `Google Gemini` · `Anthropic Claude` · `Ollama (Local LLMs)`
-- **Full-Stack & Databases:** `TypeScript` · `Next.js 16` · `React 19` · `Tailwind CSS` · `Three.js (R3F)` · `Flask` · `PostgreSQL` · `Prisma` · `Supabase` · `Stripe`
+- **App Deployment & Databases:** `TypeScript` · `Next.js 16` · `React 19` · `Tailwind CSS` · `Three.js (R3F)` · `Flask` · `PostgreSQL` · `Prisma` · `Supabase` · `Stripe`
 - **DevOps & Tools:** `Git` · `GitHub Actions` · `Docker` · `Vercel`
 
 ---
