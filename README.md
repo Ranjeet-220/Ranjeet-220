@@ -54,5 +54,5 @@ I'm an **AI & Data Science student** at **Dr. Babasaheb Ambedkar Technological U
 ### 📈 GitHub Activity
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Ranjeet-220&theme=tokyonight&hide_border=true" alt="Ranjeet-220 GitHub Streak" />
+  <img src="https://raw.githubusercontent.com/Ranjeet-220/Ranjeet-220/profile-stats/streak.svg" alt="Ranjeet-220 GitHub Streak" />
 </p>

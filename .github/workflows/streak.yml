@@ -1,0 +1,28 @@
+name: Refresh profile streak
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 */6 * * *'
+permissions:
+  contents: write
+concurrency: profile-streak
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Refresh the card only when the stats change
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 .github/scripts/streak.py
+          file="repos/$GITHUB_REPOSITORY/contents/streak.svg"
+          sha=$(gh api "$file?ref=profile-stats" --jq .sha)
+          if [ "$(git hash-object streak.svg)" != "$sha" ]; then
+            gh api -X PUT "$file" -f branch=profile-stats -f sha="$sha" \
+              -f message="Refresh public contribution totals" \
+              -f content="$(base64 -w0 streak.svg)" --silent
+          fi
