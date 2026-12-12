@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="195" viewBox="0 0 540 195" role="img">
+  <title>Ranjeet-220 · 247 contributions · Current streak 9 days · Longest streak 9 days</title>
+  <rect width="540" height="195" rx="8" fill="#1a1b27"/>
+  <path d="M180 27v141M360 27v141" stroke="#444863"/>
+  <circle cx="270" cy="67" r="39" fill="none" stroke="#70a5fd" stroke-width="4"/>
+  <path d="M270 13c2 9 10 11 10 18a10 10 0 0 1-20 0q0-6 5-10l1 6q5-5 4-14" fill="#38bdae" stroke="#1a1b27" stroke-width="3"/>
+  <g text-anchor="middle" font-family="DejaVu Sans, sans-serif">
+    <g fill="#70a5fd" font-weight="700" font-size="28">
+      <text x="90" y="78">247</text><text x="270" y="78" fill="#38bdae">9</text><text x="450" y="78">9</text>
+    </g>
+    <g fill="#a1bbff" font-weight="700" font-size="15">
+      <text x="90" y="133">Total Contributions</text><text x="270" y="133" fill="#38bdae">Current Streak</text><text x="450" y="133">Longest Streak</text>
+    </g>
+    <g fill="#bf91f3" font-size="12">
+      <text x="90" y="158">Sep 21, 2025 – Present</text><text x="270" y="158">Dec 4 – Dec 12</text><text x="450" y="158">Dec 4 – Dec 12</text>
+    </g>
+  </g>
+</svg>
