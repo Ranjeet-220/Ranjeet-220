@@ -34,7 +34,7 @@ def calendar(today):
                 if start <= day <= end:
                     counts[day] = item["contributionCount"]
     # Never replace a good card with an incomplete calendar.
-    if any(JOINED + DAY * i not in counts for i in range((today - JOINED).days)):
+    if any(JOINED + DAY * i not in counts for i in range((today - JOINED).days + 1)):
         raise ValueError("Missing contribution dates")
     return counts
 
@@ -64,23 +64,28 @@ def period(run, today):
 
 def render(counts, today):
     current, longest = streaks(counts, today)
-    total = sum(counts.values())
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="540" height="195" viewBox="0 0 540 195" role="img">
-  <title>Ranjeet-220 · {total} contributions · Current streak {current[0]} days · Longest streak {longest[0]} days</title>
-  <rect width="540" height="195" rx="8" fill="#1a1b27"/>
-  <path d="M180 27v141M360 27v141" stroke="#444863"/>
-  <circle cx="270" cy="67" r="39" fill="none" stroke="#70a5fd" stroke-width="4"/>
-  <path d="M270 13c2 9 10 11 10 18a10 10 0 0 1-20 0q0-6 5-10l1 6q5-5 4-14" fill="#38bdae" stroke="#1a1b27" stroke-width="3"/>
-  <g text-anchor="middle" font-family="DejaVu Sans, sans-serif">
-    <g fill="#70a5fd" font-weight="700" font-size="28">
-      <text x="90" y="78">{total:,}</text><text x="270" y="78" fill="#38bdae">{current[0]}</text><text x="450" y="78">{longest[0]}</text>
-    </g>
-    <g fill="#a1bbff" font-weight="700" font-size="15">
-      <text x="90" y="133">Total Contributions</text><text x="270" y="133" fill="#38bdae">Current Streak</text><text x="450" y="133">Longest Streak</text>
-    </g>
-    <g fill="#bf91f3" font-size="12">
-      <text x="90" y="158">Sep 21, 2025 – Present</text><text x="270" y="158">{period(current, today)}</text><text x="450" y="158">{period(longest, today)}</text>
-    </g>
+    start = today - 364 * DAY
+    recent = [value for day, value in counts.items() if start <= day <= today]
+    active = sum(value > 0 for value in recent)
+    metrics = [
+        ("Contributions", sum(recent), "Last 365 days", "#70a5fd"),
+        ("Active days", active, "Last 365 days", "#56d364"),
+        ("Current streak", current[0], period(current, today), "#38bdae"),
+        ("Longest streak", longest[0], period(longest, today), "#bf91f3"),
+    ]
+    title = " · ".join(f"{label}: {value}" for label, value, _, _ in metrics)
+    items = []
+    for index, (label, value, detail, color) in enumerate(metrics):
+        x = 95 + index * 190
+        items.append(f"""
+    <text x="{x}" y="75" fill="{color}" font-size="34" font-weight="700">{value:,}</text>
+    <text x="{x}" y="107" fill="#dce3ff" font-size="16" font-weight="600">{label}</text>
+    <text x="{x}" y="131" fill="#a1b1d8" font-size="11">{detail}</text>""")
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="760" height="165" viewBox="0 0 760 165" role="img">
+  <title>Ranjeet-220 · {title}</title>
+  <rect width="760" height="165" rx="12" fill="#1a1b27"/>
+  <path d="M190 32v101M380 32v101M570 32v101" stroke="#3a415b"/>
+  <g text-anchor="middle" font-family="DejaVu Sans, sans-serif">{"".join(items)}
   </g>
 </svg>
 """
